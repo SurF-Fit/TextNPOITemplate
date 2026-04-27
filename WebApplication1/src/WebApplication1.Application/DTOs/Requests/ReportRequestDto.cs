@@ -16,9 +16,9 @@ namespace WebApplication1.Application.DTOs.Requests
         public decimal TotalAmount { get; set; }
 
         [TemplatePlaceholder("{ContractDocument}", ValueType = PlaceholderValueType.SingleDocument)]
-        public IFormFile ContractDocument { get; set; }
+        public IFormFile? ContractDocument { get; set; }
 
         [TemplatePlaceholder("{AdditionalDocuments}", ValueType = PlaceholderValueType.MultipleDocuments)]
-        public List<IFormFile> AdditionalDocuments { get; set; }
+        public List<IFormFile>? AdditionalDocuments { get; set; }
     }
 }

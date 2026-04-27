@@ -18,16 +18,9 @@ namespace WebApplication1.Infrastructure.Services
         /// </summary>
         /// <param name="file"></param>
         /// <returns></returns>
-        public DocumentValue ExtractSingleDocument(IFormFile file)
+        public DocumentValue ExtractSingleDocument(byte[] fileContent, string? fileName = null)
         {
-            if (file == null)
-            {
-                return null;
-            }
-
-            using var ms = new MemoryStream();
-            file.CopyTo(ms);
-            return new DocumentValue(ms.ToArray(), file.FileName);
+            return new DocumentValue(fileContent, fileName ?? $"document_{Guid.NewGuid()}.docx");
 
         }
 
@@ -36,21 +29,13 @@ namespace WebApplication1.Infrastructure.Services
         /// </summary>
         /// <param name="files"></param>
         /// <returns></returns>
-        public List<DocumentValue> ExtractMultipleDocuments(List<IFormFile> files)
+        public List<DocumentValue> ExtractMultipleDocuments(List<(byte[] Content, string FileName)> files)
         {
             var documents = new List<DocumentValue>();
-            if (files == null)
-            {
-                return documents;
-            }
-
             foreach (var file in files)
             {
-                using var ms = new MemoryStream();
-                file.CopyTo(ms);
-                documents.Add(new DocumentValue(ms.ToArray(), file.FileName));
+                documents.Add(new DocumentValue(file.Content, file.FileName));
             }
-
             return documents;
         }
 

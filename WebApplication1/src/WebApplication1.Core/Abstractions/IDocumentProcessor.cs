@@ -4,8 +4,8 @@ namespace WebApplication1.Core.Abstractions
 {
     public interface IDocumentProcessor
     {
-        DocumentValue ExtractSingleDocument(IFormFile file);
-        List<DocumentValue> ExtractMultipleDocuments(List<IFormFile> files);
+        DocumentValue ExtractSingleDocument(byte[] fileContent, string fileName = null);
+        List<DocumentValue> ExtractMultipleDocuments(List<(byte[] Content, string FileName)> files);
         byte[] MergeDocuments(List<DocumentValue> documents);
     }
 }

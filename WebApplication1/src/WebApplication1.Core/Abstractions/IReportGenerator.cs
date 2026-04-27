@@ -1,4 +1,4 @@
-namespace WebApplication1.Core.Abstractions
+namespace WebApplication1.Core.Models
 {
     public interface IReportGenerator
     {

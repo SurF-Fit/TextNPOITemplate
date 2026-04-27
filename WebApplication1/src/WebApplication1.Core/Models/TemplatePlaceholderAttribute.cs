@@ -11,7 +11,7 @@ namespace WebApplication1.Core.Models
     {
         public string Placeholder { get; set; }
         public PlaceholderValueType ValueType { get; set; } = PlaceholderValueType.Text;
-        public string Format { get; set; }
+        public string? Format { get; set; }
         public TemplatePlaceholderAttribute(string placeholder)
         {
             Placeholder = placeholder;

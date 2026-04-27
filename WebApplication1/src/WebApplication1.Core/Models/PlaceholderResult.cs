@@ -8,8 +8,8 @@ namespace WebApplication1.Core.Models
         /// <summary>
         /// Результат обработки плейсхолдера (может быть текст или коллекция документов)
         /// </summary>
-        public string PlaceholderKey { get; set; }
-        public string TextValue { get; set; }
+        public string PlaceholderKey { get; set; } = string.Empty;
+        public string TextValue { get; set; } = string.Empty;
         public List<DocumentValue> Documents { get; set; } = new();
         public PlaceholderValueType Type { get; set; }
 

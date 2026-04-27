@@ -9,7 +9,7 @@ namespace WebApplication1.Core.Models
         public byte[] Content { get; set; }
         public string FileName { get; set; }
         public DateTime UploadedAd { get; set; }
-        public DocumentValue(byte[] content, string fileName = null)
+        public DocumentValue(byte[] content, string fileName = null!)
         {
             Content = content;
             FileName = fileName ?? $"document_{Guid.NewGuid()}.docx";

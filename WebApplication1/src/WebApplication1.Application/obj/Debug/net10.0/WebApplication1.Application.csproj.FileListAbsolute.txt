@@ -1,0 +1,15 @@
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\bin\Debug\net10.0\WebApplication1.Application.deps.json
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\bin\Debug\net10.0\WebApplication1.Application.dll
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\bin\Debug\net10.0\WebApplication1.Application.pdb
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\bin\Debug\net10.0\WebApplication1.Core.dll
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\bin\Debug\net10.0\WebApplication1.Core.pdb
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.csproj.AssemblyReference.cache
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.AssemblyInfoInputs.cache
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.AssemblyInfo.cs
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.csproj.CoreCompileInputs.cache
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebAppli.D223C664.Up2Date
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.dll
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\refint\WebApplication1.Application.dll
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\WebApplication1.Application.pdb
+D:\Работы и конспекты\1\Генератор отчета NPOI C#\WebApplication1\src\WebApplication1.Application\obj\Debug\net10.0\ref\WebApplication1.Application.dll
